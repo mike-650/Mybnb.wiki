@@ -6,7 +6,6 @@ store = {
       [spotId]: {
         spotData,
       },
-      optionalOrderedList: [],
     },
     singleSpot: {
       spotData,
@@ -25,7 +24,6 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
     user: {
       [reviewId]: {
@@ -38,7 +36,6 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
   },
   bookings: {
@@ -49,13 +46,11 @@ store = {
           spotData,
         },
       },
-      optionalOrderedList: [],
     },
     spot: {
       [bookingId]: {
         bookingData,
       },
-      optionalOrderedList: [],
     },
   },
 };
